@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-ink-50 text-ink-900 dark:bg-ink-950 dark:text-ink-100 font-sans;
+  }
+  *:focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-white dark:ring-offset-ink-900 rounded;
+  }
+  ::selection {
+    @apply bg-brand-200 text-ink-900;
+  }
+}
+
+@layer components {
+  .skeleton {
+    @apply bg-ink-200/60 dark:bg-ink-800/60 rounded;
+    background-image: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    background-size: 1000px 100%;
+    @apply animate-shimmer;
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(154, 163, 179, 0.4) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: rgba(154, 163, 179, 0.4);
+    border-radius: 9999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+.settings-input {
+  @apply w-full px-3 py-2 rounded-lg border border-ink-200 dark:border-ink-700 bg-white dark:bg-ink-900 text-sm text-ink-800 dark:text-ink-200 focus:outline-none focus:ring-2 focus:ring-brand-500;
+}
+
+.reader-content p {
+  @apply mb-5 leading-relaxed;
+}
+.reader-content h2 {
+  @apply text-2xl font-bold mt-10 mb-4;
+}
+.reader-content h3 {
+  @apply text-xl font-semibold mt-8 mb-3;
+}
+.reader-content ul {
+  @apply list-disc pl-6 mb-5 space-y-2;
+}
+.reader-content ol {
+  @apply list-decimal pl-6 mb-5 space-y-2;
+}
+.reader-content blockquote {
+  @apply border-l-4 border-brand-400 pl-4 italic text-ink-600 dark:text-ink-300 my-6;
+}
+.reader-content code {
+  @apply bg-ink-100 dark:bg-ink-800 px-1.5 py-0.5 rounded text-sm font-mono;
+}
+.reader-content pre {
+  @apply bg-ink-900 dark:bg-ink-900 text-ink-100 p-4 rounded-lg overflow-x-auto my-6 text-sm;
+}
+.reader-content pre code {
+  @apply bg-transparent p-0 text-ink-100;
+}

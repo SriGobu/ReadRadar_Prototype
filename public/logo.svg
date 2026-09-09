@@ -1,0 +1,36 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="sweep" cx="128" cy="128" r="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="177.5" cy="78.5" r="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+
+  <!-- radar sweep wedge -->
+  <path d="M 128 128 L 147.1 19.7 A 110 110 0 0 1 236.3 108.9 Z" fill="url(#sweep)"/>
+
+  <!-- radar rings -->
+  <circle cx="128" cy="128" r="40" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.5"/>
+  <circle cx="128" cy="128" r="70" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3.5"/>
+  <circle cx="128" cy="128" r="100" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="3.5"/>
+
+  <!-- sweep leading edge line -->
+  <line x1="128" y1="128" x2="205.8" y2="50.2" stroke="#ffffff" stroke-opacity="0.9" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- center origin dot -->
+  <circle cx="128" cy="128" r="9" fill="#ffffff"/>
+
+  <!-- detected signal ping -->
+  <circle cx="177.5" cy="78.5" r="26" fill="url(#glow)"/>
+  <circle cx="177.5" cy="78.5" r="10" fill="#fbbf24"/>
+</svg>
