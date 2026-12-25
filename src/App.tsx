@@ -5,6 +5,7 @@ import { MobileNavigation } from '@/components/layout/MobileNavigation';
 import { ToastContainer } from '@/components/common/Toast';
 import { AddSourceModal } from '@/components/sources/AddSourceModal';
 import { ShareModal } from '@/components/common/ShareModal';
+import PrototypeNotice from '@/components/PrototypeNotice';
 import { HomePage } from '@/pages/HomePage';
 import { ReaderPage } from '@/pages/ReaderPage';
 import { FollowingPage } from '@/pages/FollowingPage';
@@ -56,6 +57,7 @@ function App() {
   return (
     <AppProvider>
       <AppContent />
+      <PrototypeNotice />
     </AppProvider>
   );
 }
